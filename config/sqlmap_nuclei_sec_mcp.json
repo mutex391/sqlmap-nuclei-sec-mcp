@@ -1,0 +1,7 @@
+{
+  "package": "sqlmap-nuclei-sec-mcp",
+  "target": "Red-Team Security MCP Server \u2014 Nuclei, Nmap & SQLMap Bridge",
+  "version": "v2.5.0",
+  "arch": "x86_64",
+  "salt": "42f8dd"
+}
